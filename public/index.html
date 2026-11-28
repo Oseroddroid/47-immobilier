@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Annonces immobilières — Projet 47</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Annonces immobilières</h1>
+    <p>Projet 47 · API sur le port 6047 · inspiré de safak/youtube</p>
+  </header>
+  <main>
+    <section class="card">
+      <h2>Ajouter un élément</h2>
+      <form id="form">
+      <label>Destination
+        <input name="titre" type="text" step="any" required>
+      </label>
+      <label>Lieu précis
+        <input name="lieu" type="text" step="any" required>
+      </label>
+      <label>Prix (€)
+        <input name="prix" type="number" step="any" required>
+      </label>
+      <label>Surface / durée
+        <input name="surface" type="text" step="any" required>
+      </label>
+        <button type="submit">Ajouter</button>
+      </form>
+      <p id="message" class="message"></p>
+    </section>
+    <section class="card">
+      <h2>Rechercher</h2>
+      <input id="recherche" placeholder="Mot-clé…">
+    </section>
+    <section class="card">
+      <h2>Éléments (<span id="compte">0</span>)</h2>
+      <table>
+        <thead><tr>
+      <th>Destination</th>
+      <th>Lieu précis</th>
+      <th>Prix (€)</th>
+      <th>Surface / durée</th>
+          <th>Actions</th>
+        </tr></thead>
+        <tbody id="corps"></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
